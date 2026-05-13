@@ -1,0 +1,216 @@
+h1 {
+    margin: 8px 0 20px 0;
+}
+
+.app {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: aliceblue;
+    min-width: 90%;
+    min-height: 70vh;
+    border-radius: 24px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin: 24px auto;
+}
+
+.prompt_div {
+    margin: 0 6px;
+}
+
+.prompt_control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    width: 100%;
+}
+
+#prompt_div p {
+    margin: 12px 0 0 0;
+    text-align: center;
+}
+
+#prompt_text {
+    min-height: 40px;
+    max-height: 300px;
+    width: 360px;
+
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 16px;
+    box-sizing: border-box;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    font-size: 16px;
+    resize: none;
+    overflow-y: hidden;
+
+    transition: border-color 0.2s;
+}
+
+#prompt_text:focus {
+    outline: none;
+    border-color: #6b5cff;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+#submit_prompt, #record_audio {
+    background-color: white;
+    border-radius: 16px;
+    border-width: 1px;
+    border-color: #ccc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: border-color 0.2s;
+}
+
+#submit_prompt:hover {
+    border-color: #6b5cff;
+}
+
+#submit_img {
+    height: 30px;
+    width: 30px;
+    object-fit: contain;
+}
+
+#record_audio:hover {
+    border-color: #6b5cff;
+}
+
+#microphone_img {
+    height: 24px;
+    width: 24px;
+    object-fit: contain;
+
+    transition: filter 0.1s;
+}
+
+#record_audio.active_audio img {
+    filter: brightness(0) saturate(100%)
+            invert(16%) sepia(96%)
+            saturate(7484%) hue-rotate(357deg);
+}
+
+#methods_div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    margin-top: 16px;
+}
+
+.table_wrapper {
+    width: 95%;
+    min-width: 300px;
+    overflow: hidden;
+    overflow-x: auto;
+    margin: 12px 0;
+
+    border-radius: 16px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.schedule_table {
+    width: 100%;
+    min-width: 300px;
+    border-collapse: collapse;
+}
+
+.schedule_table th,
+.schedule_table td {
+    border: 1px solid #D1D5DB;
+    padding: 12px;
+}
+
+.schedule_table thead {
+    background-color: #EDEDFEFF;
+    border-radius: 16px;
+}
+
+.schedule_table tbody {
+    background-color: white;
+    border-radius: 16px;
+}
+
+.lesson_div {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    margin: 12px 0;
+}
+
+.lesson_div h2 {
+    margin: 0 0 6px 0;
+}
+
+.lesson_div p {
+    margin: 8px 0;
+}
+
+.lesson_div button {
+    display: block;
+    border-radius: 16px;
+    border: 1px solid #ccc;
+    background-color: #EDEDFEFF;
+
+    margin-top: 16px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: border-color 0.2s;
+}
+
+.lesson_div button:hover {
+    border-color: #6b5cff;
+}
+
+@media (max-width: 600px) {
+    .app {
+        margin: 0;
+        padding: 20px 0;
+        height: 100%;
+        width: 100%;
+        border-radius: 40px;
+        min-height: 100vh;
+    }
+}
+
+html {
+    min-height: 100%;
+    color: #111827;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #4B3F92;
+}

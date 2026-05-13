@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>AI lesson manager</title>
+    <link rel="stylesheet" href="../static/root.css">
+</head>
+<body>
+    <script>
+        const api_host = "{{ api_host }}";
+    </script>
+    <script src="../static/init_group_id.js"></script>
+    <div class="app">
+        <header>
+            <h1 class="logo"><i style="color: #4B3F92">AI</i> Lesson Manager</h1>
+        </header>
+        <main class="main">
+            <div id="prompt_div" class="prompt_div">
+                <div class="prompt_control">
+                    <textarea id="prompt_text" placeholder="Type your message..." rows="1"></textarea>
+                    <button id="submit_prompt" onclick="submit_prompt(prompt_text.value)">
+                        <img id="submit_img" src="../static/arrow_up_icon.svg">
+                    </button>
+                    <button class="inactive_audio" id="record_audio">
+                        <img id="microphone_img" src="../static/microphone_icon.webp">
+                    </button>
+                </div>
+            </div>
+            <div id="methods_div" class="methods_div">
+            </div>
+        </main>
+    </div>
+    <script src="../static/root.js"></script>
+</body>
+</html>
